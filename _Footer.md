@@ -5,7 +5,7 @@ model-factory
 |
 [opendrr-api](https://github.com/OpenDRR/opendrr-api/wiki)
 |
-[opendrr-platform](https://github.com/OpenDRR/opendrr-platform/wiki)
+[opendrr](https://github.com/OpenDRR/opendrr/wiki)
 |
 [python-env](https://github.com/OpenDRR/python-env/wiki)
 |
